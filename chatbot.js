@@ -107,7 +107,7 @@ document.addEventListener('DOMContentLoaded', () => {
       replies: ["🚀 View Projects", "💼 Experience", "📧 Contact Info"]
     },
     experience: {
-      text: "💼 <strong>Current &amp; past roles</strong>:<br>• <strong>Software Engineering Intern @ Unisys</strong> (Apr 2026–Present) — enterprise software development and workflows.<br>• <strong>Java Full Stack Developer Intern @ JSpiders</strong> (Feb–Apr 2026) — backend, databases, REST APIs, deployment.<br>• <strong>B.Tech CSE @ Dayananda Sagar University</strong> — graduated 2026.",
+      text: "💼 <strong>Current &amp; past roles</strong>:<br>• <strong>Associate Cloud Engineer @ Unisys</strong> (Oct 2026–Present, full-time) — building serverless MCP servers on AWS Lambda for an Amazon Bedrock AgentCore AIOps agent (ServiceNow automation, Windows health checks), deployed with CloudFormation.<br>• <strong>Student Technical Intern @ Unisys</strong> (Apr–Sep 2026) — enterprise software development; converted to full-time.<br>• <strong>Java Full Stack Developer Intern @ JSpiders</strong> (Feb–Apr 2026) — backend, databases, REST APIs, deployment.<br>• <strong>B.Tech CSE @ Dayananda Sagar University</strong> — graduated 2026.",
       replies: ["🚀 View Projects", "🛠️ Core Skills", "📧 Contact Info"]
     },
     contact: {
